@@ -1,6 +1,10 @@
 # DEBUG logging
 
+see [debug documentation](https://www.npmjs.com/package/debug)
+
 ## options
+
+#### options
 
 console DEBUG=opcuaIIoT:{option},opcuaIIoT:{option},...
  
@@ -36,7 +40,7 @@ console DEBUG=opcuaIIoT:{option},opcuaIIoT:{option},...
  * response
     * response:details
 
-## verbose examples
+#### verbose examples
 
     DEBUG=opcuaIIoT:client:*,opcuaIIoT:connector,opcuaIIoT:browser,opcuaIIoT:listener:*,opcuaIIoT:server node-red -v
 
@@ -48,7 +52,7 @@ console DEBUG=opcuaIIoT:{option},opcuaIIoT:{option},...
 
     DEBUG=opcuaIIoT:connector* node-red
 
-## moderate examples
+#### moderate examples
 
     DEBUG=opcuaIIoT:client,opcuaIIoT:client:read,opcuaIIoT:client:write,opcuaIIoT:connector,opcuaIIoT:server node-red
 
