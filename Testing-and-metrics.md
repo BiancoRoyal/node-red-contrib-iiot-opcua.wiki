@@ -1,10 +1,10 @@
 Testing and metrics
 
 * Code Coverage
- * Codacy
+  * Codacy
 * Unit Tests
- * Node-RED flows
- * node-opcua API calls
+  * Node-RED flows
+  * node-opcua API calls
 * Integration Tests
   * node-opcua
   * Unified Automation
