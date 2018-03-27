@@ -1,6 +1,6 @@
 Read Node
 
-![read flow example](https://github.com/biancode/node-red-contrib-iiot-opcua/blob/master/images/opcua-iiot-read-example.png)
+![read flow example](https://github.com/biancode/node-red-contrib-iiot-opcua/blob/master/images/read-examplev220.png)
 
 ## browse to read
 ![Browser Inject to Read Node](https://github.com/biancode/node-red-contrib-iiot-opcua/blob/master/images/wiki/browserResultMessageToRead.png)
