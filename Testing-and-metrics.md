@@ -11,4 +11,3 @@ Testing and metrics
   * Harting
   * Prosys
   * Siemens
-* Migration to TypeScript
