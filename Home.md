@@ -1,6 +1,12 @@
-Welcome to the node-red-iiot-opcua wiki!
+Welcome to the node-red-contrib-iiot-opcua wiki!
 
 You are following the white rabbit, great!
+
+#### v4.x
+takes a long-term ...
+
+## v3.x
+coming soon ...
 
 ## v2.x
 [YouTube Playlist Node-RED IIoT OPC UA v2](https://www.youtube.com/playlist?list=PLdcYFhtEB7oke6US0tPIOLgp4oPe4cami)
