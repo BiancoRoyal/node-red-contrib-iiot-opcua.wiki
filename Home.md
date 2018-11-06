@@ -6,7 +6,7 @@ You are following the white rabbit, great!
 takes a long-term ...
 
 ## v3.x
-coming soon ...
+[YouTube Playlist Node-RED IIoT OPC UA v3](https://www.youtube.com/playlist?list=PLdcYFhtEB7oke6US0tPIOLgp4oPe4cami)
 
 ## v2.x
 [YouTube Playlist Node-RED IIoT OPC UA v2](https://www.youtube.com/playlist?list=PLdcYFhtEB7oke6US0tPIOLgp4oPe4cami)
